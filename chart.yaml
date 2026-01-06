@@ -1,0 +1,5 @@
+apiversion: v2
+name: nginx # Chart name
+version: 1.0.0 #here we give chart version
+description: nginx helm chart
+appVersion: latest #here we give the application version

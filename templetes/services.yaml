@@ -1,0 +1,14 @@
+apiversion: vi
+kind: services
+metadata:
+  name: nginx-lb
+spec:
+   type: {{ .Values.services.type }}  
+   selector:
+    purpose: helm-demo
+    project: roboshop
+ports:
+   - protocol: tcp
+     port: {{ .Values.services.serviceport }} #services port
+     targetport: 80
+     nodeport: 30007
